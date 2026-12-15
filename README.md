@@ -8,12 +8,9 @@ Je crée des sites web modernes, adaptatifs et faciles à utiliser.
 
 ### 🛠️ Mes compétences
 
-- HTML5
-- CSS3
-- JavaScript
-- React.js
-- Git
-- GitHub
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,git,github" />
+</p>
 
 ### 🎯 Actuellement
 J'améliore continuellement mes compétences en développement Front-End.
